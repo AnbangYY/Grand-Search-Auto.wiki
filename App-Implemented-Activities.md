@@ -12,7 +12,7 @@
 ## Loading Activity
 The starting activity of the app. It will delay for 2 seconds to show the logo and company details.
 
-![image](uploads/17f4200d373912508c6a3e468af04a67/image.png)
+![image](https://gitlab.cecs.anu.edu.au/u6744849/comp2100-assignment/-/wikis/uploads/17f4200d373912508c6a3e468af04a67/image.png)
 
 ## Main Activity
 After the app is loaded, app jumps into MainActivity. This activity consists of 3 buttons that jump to respective activities when clicked: Search By Name, Smart Search and How to Use.
